@@ -1,0 +1,124 @@
+.container {
+  background-color: #95b9c9;
+  width: 100%;
+  min-height: 100vh; 
+  padding-block: 30px;
+
+  .basket {
+    display: flex;
+    justify-content: center;
+    h1 {
+      font-size: clamp(2.125rem, 2.636rem + -0.68vw, 2.5rem);
+      font-weight: 400;
+      text-align: center;
+    }
+  }
+.order {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding-inline: 10px;
+
+  .card {
+    border-radius: 7px;
+    padding: 10px 15px;
+    width: 100%;
+    max-width: 800px; 
+    min-width: 700px; 
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    .Imgcard {
+      display: flex;
+      flex: 1 1 150px;
+      gap: 20px;
+      flex-wrap: wrap;
+      align-items: center;
+
+      img {
+        width: 100%;
+        max-width: 180px;
+        height: 100px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      h4 {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        font-size: clamp(1.125rem, 1.551rem + -0.57vw, 1.438rem);
+        font-weight: 500;
+        line-height: 1.4;
+
+        span {
+          font-size: clamp(0.938rem, 1.193rem + -0.34vw, 1.125rem);
+        }
+      }
+    }
+
+    .button {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+      flex: 0 0 auto;
+
+      button {
+        padding: 5px 10px;
+        background: rgba(189, 29, 29, 1);
+        color: #fff;
+        border: none;
+        cursor: pointer;
+      }
+
+      .count {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        p {
+          background-color: rgba(221, 170, 39, 1);
+          padding: 1px 12px;
+          border-radius: 12px;
+          text-align: center;
+          min-width: 30px;
+        }
+      }
+    }
+  }
+
+  .btn {
+    padding-block: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+
+    button {
+      padding: 8px 30px;
+      background-color: rgba(32, 149, 58, 1);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .order {
+    .card {
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      max-width: 400px;
+      min-width: 300px; 
+     
+    }
+  }
+}
+}
